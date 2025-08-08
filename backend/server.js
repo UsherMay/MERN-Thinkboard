@@ -9,8 +9,18 @@ app.get("/api/notes", (req, res) => {
 })
 
 app.post("/api/notes", (req, res) => {
-    // send the notes
-    res.status(201).send("your node has been created successfully");
+    // create the notes
+    res.status(201).json({message:"your node has been created successfully"});
+})
+
+app.put("/api/notes/:id", (req, res) => {
+    // create the notes
+    res.status(200).json({message:"your node has been updated successfully"});
+})
+
+app.delete("/api/notes/:id", (req, res) => {
+    // create the notes
+    res.status(200).json({message:"your node has been deleted successfully"});
 })
 
 app.listen(5001, ()=> {
