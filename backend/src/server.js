@@ -11,6 +11,8 @@ const PORT = process.env.PORT || 5001;
 
 await connectDB();
 
+//middleware
+app.use(express.json());
 app.use("/api/notes", notesRoutes);
 // app.get("/api/notes", (req, res) => {
 //     // send the notes
