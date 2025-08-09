@@ -2,3 +2,13 @@
 @plugin "daisyui" {
     themes: light --default, dark --prefersdark, forest;
 }
+
+/*@theme {
+    --border-green-custom: #00FF9D;
+}*/
+
+/*@plugin "daisyui/theme" {
+    name: "forest";
+    default: true;
+    --border-green-custom: #00FF9D;
+}*/
