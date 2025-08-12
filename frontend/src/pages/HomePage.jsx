@@ -18,7 +18,7 @@ function HomePage() {
             try{
                 const res = await api.get("/notes");
                 // const data = await res.json();
-                console.log(res.data);
+                // console.log(res.data);
                 setNotes(res.data);
                 setIsRateLimited(false);
             }
