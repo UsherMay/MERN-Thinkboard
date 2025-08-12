@@ -5,6 +5,7 @@ import axios from "axios";
 import toast from "react-hot-toast";
 import Loading from "daisyui/components/loading/index.js";
 import NoteCard from "../components/NoteCard.jsx";
+import api from "../../lib/axios.js";
 
 function HomePage() {
     const [isRateLimited, setIsRateLimited] = useState(false);
@@ -14,7 +15,7 @@ function HomePage() {
     useEffect(() => {
         const fetchData = async () => {
             try{
-                const res = await axios.get("http://localhost:5001/api/notes");
+                const res = await api.get("/notes");
                 // const data = await res.json();
                 console.log(res.data);
                 setNotes(res.data);
