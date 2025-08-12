@@ -12,7 +12,7 @@ function CreatePage() {
 
     const navigate = useNavigate();
 
-    function handleSubmit(event) {
+    async function handleSubmit(event) {
         event.preventDefault();
 
         if (!title.trim() || !content.trim()) {
@@ -45,7 +45,7 @@ function CreatePage() {
         });*/
 
         try {
-            api.post("http://localhost:5001/api/notes", {
+            await api.post("http://localhost:5001/api/notes", {
                 title,
                 content,
             });
